@@ -7,7 +7,7 @@ Abstract: Create a robotics module that can extinguish fire with X and Y axis mo
 
 Build instructions: PySide6, Streamlit.
 
-To Run: streamlit run file_name.py ; For PySide6 create a virtual enviorment -> python3 file_name.py
+To Run: Streamlit run file_name.py ; For PySide6 create a virtual enviorment -> python3 file_name.py
 
 M1 - Decide on stack, frameworks and other files labeled accordingly. Have all documents ready in PDf format.
 
