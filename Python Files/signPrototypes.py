@@ -18,6 +18,17 @@ def camAngle():
     """
     camAngle is a function that will be used to control the angle of the camera.
     """
+    MAX_ANGLE = 90  # degrees
+    MIN_ANGLE = -90  # degrees
+    while True:
+        # Get the current angle of the camera
+        current_angle = get_camera_angle()
+        # Check if the angle is within the allowed range
+        if current_angle < MIN_ANGLE:
+            set_camera_angle(MIN_ANGLE)
+        elif current_angle > MAX_ANGLE:
+            set_camera_angle(MAX_ANGLE)
+        time.sleep(0.1)  # Adjust the sleep time as needed
     pass
 def camVision():
     """

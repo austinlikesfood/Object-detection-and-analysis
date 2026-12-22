@@ -9,6 +9,7 @@ class Dashboard(QWidget):
     def __init__(self):
         super().__init__()
         self.setWindowTitle("Dashboard")
+        self.setStyleSheet("background-color: #2e2e2e; color: #ffffff;")  # Dark theme
 
         # Grid with 2 rows and 2 columns
         grid = QGridLayout(self)
