@@ -7,6 +7,15 @@ AK :: SFSU :: @austinlikesfood
 """
 What behaviors we want in this file:
 """
+import time
+import os 
+import math
+import cv2
+import numpy as np
+import logging
+
+# Set up logging
+logging.basicConfig(level=logging.INFO)
 
 def sentry():
     """
@@ -39,5 +48,10 @@ def sleepMode():
     """
     sleepMode is a function that will be used to put the application into a low-power state.
     """
-    
+    while state == "sleep":
+        for event in sleep_events:
+            perfrom_sleep_event(event)
+            reset_sleep_timer()
+        # Perform low-power operations
+        time.sleep(1)  # Sleep for a while to save power
     pass
