@@ -7,6 +7,15 @@ AK :: SFSU :: @austinlikesfood
 """
 What behaviors we want in this file:
 """
+import time
+import os 
+import math
+import cv2
+import numpy as np
+import logging
+
+# Set up logging
+logging.basicConfig(level=logging.INFO)
 
 def sentry():
     """
@@ -22,7 +31,7 @@ def camAngle():
     MIN_ANGLE = -90  # degrees
     while True:
         # Get the current angle of the camera
-        current_angle = get_camera_angle()
+        current_angle = get_camera_angle(camAngle)
         # Check if the angle is within the allowed range
         if current_angle < MIN_ANGLE:
             set_camera_angle(MIN_ANGLE)
@@ -34,4 +43,15 @@ def camVision():
     """
     camVision is a function that will be used to process the vision data from the camera.
     """
+    pass
+def sleepMode():
+    """
+    sleepMode is a function that will be used to put the application into a low-power state.
+    """
+    while state == "sleep":
+        for event in sleep_events:
+            perfrom_sleep_event(event)
+            reset_sleep_timer()
+        # Perform low-power operations
+        time.sleep(1)  # Sleep for a while to save power
     pass
